@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎬 CineShow - Cinema Booking System Backend
 
 Backend API cho hệ thống đặt vé xem phim trực tuyến. Ứng dụng được xây dựng bằng Spring Boot 3.5.5 và Java 17.
@@ -475,3 +476,7 @@ Copyright © 2024. All rights reserved.
 ---
 
 **Happy Coding! 🎉**
+=======
+# PHT-Cinema_backend
+PHT Cinema is an online ticket booking system &amp; cinema management
+>>>>>>> a71c2d66ad39a3161f957eb533c19eab3bcea306
