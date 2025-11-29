@@ -1,0 +1,33 @@
+server:
+  port: 8885
+  address: 0.0.0.0
+spring:
+  application:
+    name: PHT Cinema VN
+  profiles:
+    active: dev
+  jackson:
+    time-zone: Asia/Ho_Chi_Minh
+    date-format: yyyy-MM-dd HH:mm:ss
+  jpa:
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: Asia/Ho_Chi_Minh
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*' # mở tất cả các endpoint của Actuator
+  endpoint:
+    health:
+      show-details: ALWAYS
+
+qr:
+  secret: your-secure-256-bit-secret-key-change-this-in-production
+
+logging:
+  level:
+    root: INFO
+    web: INFO
